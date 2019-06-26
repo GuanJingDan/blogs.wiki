@@ -1,6 +1,7 @@
 ## JAVA基础
 * [集合（增强for循环）](https://github.com/GuanJingDan/blogs/wiki/%E9%9B%86%E5%90%88%EF%BC%88%E5%A2%9E%E5%BC%BAfor%E5%BE%AA%E7%8E%AF%EF%BC%89)
 * [集合（可变参数）](https://github.com/GuanJingDan/blogs/wiki/%E9%9B%86%E5%90%88%EF%BC%88%E5%8F%AF%E5%8F%98%E5%8F%82%E6%95%B0%EF%BC%89)
+* [静态导入](https://github.com/GuanJingDan/blogs/wiki/%E9%9D%99%E6%80%81%E5%AF%BC%E5%85%A5)
 
 ## SpringMVC
 * [Spring入门]
