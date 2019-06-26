@@ -1,4 +1,4 @@
-
+##  foreach & Iterator & ListIterator & keySet & entrySet()
 ```
 import java.util.*;
 
