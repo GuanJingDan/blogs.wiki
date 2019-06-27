@@ -5,6 +5,7 @@
 
 ## Spring
 * [Spring IOC容器实例化](https://github.com/GuanJingDan/blogs/wiki/Spring-IOC%E5%AE%B9%E5%99%A8%E5%AE%9E%E4%BE%8B%E5%8C%96)
+* [Spring容器创建bean对象](https://github.com/GuanJingDan/blogs/wiki/Spring%E5%AE%B9%E5%99%A8%E5%88%9B%E5%BB%BAbean%E5%AF%B9%E8%B1%A1)
 
 ## SpringCloud
 
