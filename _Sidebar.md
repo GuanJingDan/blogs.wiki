@@ -4,7 +4,7 @@
 * [静态导入](https://github.com/GuanJingDan/blogs/wiki/%E9%9D%99%E6%80%81%E5%AF%BC%E5%85%A5)
 
 ## Spring
-* [Spring IOC]
+* [Spring IOC容器实例化](https://github.com/GuanJingDan/blogs/wiki/Spring-IOC%E5%AE%B9%E5%99%A8%E5%AE%9E%E4%BE%8B%E5%8C%96)
 
 ## SpringCloud
 
