@@ -7,7 +7,7 @@
 * [Spring IOC容器实例化](https://github.com/GuanJingDan/blogs/wiki/Spring-IOC%E5%AE%B9%E5%99%A8%E5%AE%9E%E4%BE%8B%E5%8C%96)
 * [Spring容器创建bean对象](https://github.com/GuanJingDan/blogs/wiki/Spring%E5%AE%B9%E5%99%A8%E5%88%9B%E5%BB%BAbean%E5%AF%B9%E8%B1%A1)
 * [关系注入](https://github.com/GuanJingDan/blogs/wiki/%E5%85%B3%E7%B3%BB%E6%B3%A8%E5%85%A5)
-* [值注入](https://github.com/GuanJingDan/blogs/wiki/%E5%80%BC%E6%B3%A8%E5%85%A5)
+* [值注入、集合注入](https://github.com/GuanJingDan/blogs/wiki/值注入、集合注入)
 * [注入Spring表达式](https://github.com/GuanJingDan/blogs/wiki/%E6%B3%A8%E5%85%A5Spring%E8%A1%A8%E8%BE%BE%E5%BC%8F%E5%80%BC)
 
 ## SpringCloud
