@@ -9,6 +9,8 @@
 * [关系注入](https://github.com/GuanJingDan/blogs/wiki/%E5%85%B3%E7%B3%BB%E6%B3%A8%E5%85%A5)
 * [值注入、集合注入](https://github.com/GuanJingDan/blogs/wiki/值注入、集合注入)
 * [注入Spring表达式](https://github.com/GuanJingDan/blogs/wiki/%E6%B3%A8%E5%85%A5Spring%E8%A1%A8%E8%BE%BE%E5%BC%8F%E5%80%BC)
+* [组件扫描技术]
+* [组件扫描技术-信息注入]
 
 ## SpringCloud
 
