@@ -13,6 +13,7 @@
 * [组件扫描技术-信息注入]
 * [SpringMVC流程]
 * [SpringMVC注解配置使用]
+* [SpringMVC传值（请求参数、响应传值、session）]
 
 ## SpringCloud
 
