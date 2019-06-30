@@ -19,6 +19,8 @@
 
 ## SpringBoot
 * [SpringBoot注解说明]
+* [SpringBoot整合MyBatis]
+* [SpringBoot整合Redis]
 
 ## SpringCloud
 
